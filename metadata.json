@@ -1,0 +1,8 @@
+{
+  "name": "Odd One Out Worksheet Generator",
+  "description": "Customize icon sets, grid size, difficulty, pages & themes to print 100% vector odd-one-out worksheets and answer keys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
